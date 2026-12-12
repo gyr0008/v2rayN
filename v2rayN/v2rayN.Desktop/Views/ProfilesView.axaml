@@ -118,7 +118,6 @@
                 ItemsSource="{Binding ProfileItems}"
                 ShowRowNumbers="True">
                 <DataGrid.KeyBindings>
-                    <KeyBinding Command="{Binding Export2ShareUrlCmd}" Gesture="Ctrl+C" />
                     <KeyBinding Command="{Binding SetDefaultServerCmd}" Gesture="Enter" />
                 </DataGrid.KeyBindings>
                 <DataGrid.ContextMenu>
@@ -127,10 +126,7 @@
                             x:Name="menuSetDefaultServer"
                             Header="{x:Static resx:ResUI.menuSetDefaultServer}"
                             InputGesture="Enter" />
-                        <MenuItem
-                            x:Name="menuEditServer"
-                            Header="{x:Static resx:ResUI.menuEditServer}"
-                            InputGesture="Ctrl+D" />
+                        <!-- Privacy build: edit server removed. -->
                         <MenuItem x:Name="menuCopyServer" Header="{x:Static resx:ResUI.menuCopyServer}" />
                         <MenuItem
                             x:Name="menuRemoveServer"
@@ -190,22 +186,7 @@
                             x:Name="menuSelectAll"
                             Header="{x:Static resx:ResUI.menuSelectAll}"
                             InputGesture="Ctrl+A" />
-                        <Separator />
-                        <MenuItem
-                            x:Name="menuShareServer"
-                            Header="{x:Static resx:ResUI.menuShareServer}"
-                            InputGesture="Ctrl+F" />
-                        <MenuItem Header="{x:Static resx:ResUI.menuExportConfig}">
-                            <MenuItem x:Name="menuExport2ClientConfig" Header="{x:Static resx:ResUI.menuExport2ClientConfig}" />
-                            <MenuItem x:Name="menuExport2ClientConfigClipboard" Header="{x:Static resx:ResUI.menuExport2ClientConfigClipboard}" />
-                            <Separator />
-                            <MenuItem
-                                x:Name="menuExport2ShareUrl"
-                                Header="{x:Static resx:ResUI.menuExport2ShareUrl}"
-                                InputGesture="Ctrl+C" />
-                            <MenuItem x:Name="menuExport2ShareUrlBase64" Header="{x:Static resx:ResUI.menuExport2ShareUrlBase64}" />
-                            <MenuItem x:Name="menuExport2InnerUri" Header="{x:Static resx:ResUI.menuExport2InnerUri}" />
-                        </MenuItem>
+                        <!-- Privacy build: share and export menu removed. -->
                         <Separator />
                         <MenuItem Header="{x:Static resx:ResUI.menuGenGroupServer}">
                             <MenuItem x:Name="menuGenGroupAllServer" Header="{x:Static resx:ResUI.menuAllServers}" />
@@ -244,18 +225,7 @@
                         </DataGridTemplateColumn.CellTemplate>
                     </DataGridTemplateColumn>
 
-                    <DataGridTextColumn
-                        Width="120"
-                        Binding="{Binding Address}"
-                        Header="{x:Static resx:ResUI.LvAddress}"
-                        IsReadOnly="True"
-                        Tag="Address" />
-                    <DataGridTextColumn
-                        Width="60"
-                        Binding="{Binding Port}"
-                        Header="{x:Static resx:ResUI.LvPort}"
-                        IsReadOnly="True"
-                        Tag="Port" />
+                    <!-- Privacy build: address and port columns hidden. -->
                     <DataGridTextColumn
                         Width="100"
                         Binding="{Binding Network}"
